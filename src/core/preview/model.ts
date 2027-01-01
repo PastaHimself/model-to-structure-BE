@@ -278,6 +278,11 @@ export function decodePreview(bytes: Uint8Array, options: PreviewOptions = {}): 
     throw error;
   }
   const volume = assertPreviewSize(structure.size);
+  let claimed = 0;
+  for (let i=0; i<volume; i++) {
+    if (structure.primary[i] === -1 && structure.secondary[i] === -1) continue;
+    if (++claimed > LIMITS.maxPreviewWritten) throw new M2SError("LIMIT_PREVIEW_WRITTEN","Preview exceeds 32,768 written positions");
+  }
   const normalized = normalizePreviewOptions(options, structure.size);
   const [sizeX, sizeY, sizeZ] = structure.size;
 

@@ -325,6 +325,9 @@ describe('binary-driven offline previews', () => {
   });
 
   it('enforces preview limits and validates view, layer, and geometry options', () => {
+    const dense = encodeStructure({...makePreviewFixture(), size:[64,9,64],
+      primary:new Int32Array(64*9*64),secondary:new Int32Array(64*9*64).fill(-1)});
+    expectCode(()=>decodePreview(dense),'LIMIT_PREVIEW_WRITTEN');
     expect(assertPreviewSize([64, 256, 64])).toBe(LIMITS.maxPreviewCells);
     expectCode(() => assertPreviewSize([65, 256, 64]), 'LIMIT_PREVIEW_CELLS');
     expectCode(() => renderPreviewLayerSvg(fixtureBytes, 2), 'PREVIEW_LAYER_INVALID');

@@ -14,6 +14,8 @@ export const LIMITS = Object.freeze({
   maxNbtCollectionItems: 2_000_000,
   maxNbtOutputBytes: 64 * 1024 * 1024,
   maxPreviewCells: 1_048_576,
+  maxPreviewWritten: 32_768,
+  maxSimulationWritten: 131_072,
   maxPackAssets: 256,
   maxPackOutputBytes: 64 * 1024 * 1024,
   maxBatchConcurrency: 4,
