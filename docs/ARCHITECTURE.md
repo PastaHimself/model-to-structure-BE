@@ -28,7 +28,7 @@ Limits are checked before allocation. Exceeding one produces a stable `LIMIT_*` 
 | Resource | Default limit |
 | --- | ---: |
 | Input JSON bytes | 8 MiB |
-| Elements / groups | 4,096 / 2,048 |
+| Elements / groups / textures | 4,096 / 2,048 / 4,096 |
 | Outliner nesting depth | 64 |
 | Structure dimensions | X ≤ 64, Y ≤ 256, Z ≤ 64 |
 | Structure volume | 1,048,576 voxels (64 × 256 × 64) |

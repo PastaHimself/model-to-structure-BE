@@ -2,6 +2,7 @@ export const LIMITS = Object.freeze({
   maxInputBytes: 8 * 1024 * 1024,
   maxElements: 4_096,
   maxGroups: 2_048,
+  maxTextures: 4_096,
   maxNestingDepth: 64,
   maxStructureX: 64,
   maxStructureY: 256,
