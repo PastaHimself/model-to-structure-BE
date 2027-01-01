@@ -1,3 +1,4 @@
+import { simulate } from '../core/simulation.js';
 import { spawnSync } from 'node:child_process';
 import { readdirSync } from 'node:fs';
 import { basename, dirname, join } from 'node:path';
@@ -10,7 +11,7 @@ const conversion = 'preset palette units-per-block uniform-scale target-height o
 const allowed: Record<string,string> = {
   check: conversion, convert: conversion+' out force', batch: conversion+' out force',
   inspect:'', preview:'out force grid bounding-box ground anchor conflicts layer',
-  pack:'out force structures', 'validate-pack':'', verify:'all',
+  pack:'out force structures', 'validate-pack':'', simulate:'seed orientation scenario origin', verify:'all',
 };
 function usage(message:string): never { throw new M2SError('CLI_USAGE',message); }
 function vector(text:string): Vec3 {
@@ -41,6 +42,7 @@ export function execute(argv: string[]): unknown {
   const write = output(str('out') ?? 'build',flag('force'));
   if (command === 'validate-pack') return validateBehaviorPackFiles(packFiles(input));
   if (command === 'pack') {
+    if (str('out')?.toLowerCase().endsWith('.mcpack')) usage('Use an output directory. Archive export is unsupported.');
     const raw = json(input);
     const structures = new Map<string,Uint8Array>();
     let remaining = LIMITS.maxPackOutputBytes;
@@ -57,6 +59,12 @@ export function execute(argv: string[]): unknown {
     return report;
   }
   const origin = str('origin');
+  if (command === 'simulate') {
+    return {structure:basename(input),placement:simulate(read(input,LIMITS.maxNbtOutputBytes),{
+      scenario:str('scenario') ?? 'flat',seed:integerOption(args,'seed') ?? 0,
+      orientation:integerOption(args,'orientation') ?? 0,anchor:origin ? vector(origin) : [0,65,0],
+    })};
+  }
   if (command === 'inspect' || command === 'preview') {
     const bytes = read(input,LIMITS.maxNbtOutputBytes);
     const {size,palette,primary,worldOrigin,formatVersion} = decodeStructure(bytes);

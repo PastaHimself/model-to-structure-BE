@@ -9,3 +9,4 @@ export * from './core/preview.js';
 export * from './core/structure/index.js';
 export * from './core/types.js';
 export * from './core/voxelization.js';
+export * from './core/simulation.js';

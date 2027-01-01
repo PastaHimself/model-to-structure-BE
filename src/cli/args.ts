@@ -47,6 +47,7 @@ export const COMMANDS = [
   'batch',
   'pack',
   'validate-pack',
+  'simulate',
   'verify',
 ] as const;
 
