@@ -98,6 +98,8 @@ describe('deterministic voxelization', () => {
     const first = convert([stone, trunk], { unitsPerBlock: 1 });
     const reversed = convert([trunk, stone], { unitsPerBlock: 1 });
     expect(first.report.tiedConflictCount).toBe(1);
+    const winner = makeElement('z-winner', [0, 0, 0], [1, 1, 1], 6, 'leaves');
+    expect(convert([stone, trunk, winner], { unitsPerBlock: 1 }).report.tiedConflictCount).toBe(0);
     expect(first.diagnostics.some((item) => item.code === 'MATERIAL_PRIORITY_TIE')).toBe(true);
     expect(blockNameAt(first, 0)).toBe('minecraft:oak_log');
     expect(encodeStructure(first.structure)).toEqual(encodeStructure(reversed.structure));

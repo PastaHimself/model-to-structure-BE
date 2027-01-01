@@ -82,7 +82,7 @@ function resolveElements(
   if (settings.terrainMode === 'preserve' && active.some((element) => element.carve)) {
     throw new M2SError('CARVE_REQUIRES_MODE', 'Elements marked carve require terrainMode: carve');
   }
-  const sorted = [...active].sort((left, right) => compareStrings(left.uuid, right.uuid));
+  const sorted = [...active].sort((left, right) => right.priority - left.priority || compareStrings(left.uuid, right.uuid));
   const uuids = new Set<string>();
   const computations = sorted.map((element): ElementComputation => {
     if (uuids.has(element.uuid)) throw new M2SError('DUPLICATE_UUID', `Duplicate element UUID ${element.uuid}`);
