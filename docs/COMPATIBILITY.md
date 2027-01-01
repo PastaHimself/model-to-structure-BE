@@ -58,3 +58,9 @@ Mojang metadata is **(c) Mojang AB, all rights reserved**, subject to the Minecr
 - `rotate_around_center` (requires feature format 1.26.20): **NOT IMPLEMENTED**; generated features use origin-corner rotation.
 - Blockbench format versions older/newer than 5.0, meshes, OBJ/GLB, rotated cubes, inflation, and nested transforms: **NOT IMPLEMENTED** and rejected with stable diagnostics.
 - Loading in Minecraft, Blockbench GUI round-trips, and visual manual inspection: **DEFERRED**. Offline verification never fabricates these results.
+
+## Placement order
+
+The [feature rule distribution](https://learn.microsoft.com/minecraft/creator/reference/content/featuresreference/examples/features/feature_rule_definition?view=minecraft-bedrock-stable) samples horizontal coordinates before evaluating height in zxy order. The [scatter feature](https://learn.microsoft.com/minecraft/creator/reference/content/featuresreference/examples/features/minecraft_scatter_feature?view=minecraft-bedrock-stable) applies relative offsets. Sampling horizontal positions there after resolving height would reuse one height across uneven terrain. The generator therefore samples X and Z in the rule and uses a single chance check per candidate in the wrapper. Both references retrieved 2027-01-01. Runtime behavior remains deferred.
+
+[Bedrock Wiki structure paths](https://wiki.bedrock.dev/nbt/mcstructure.html) (retrieved 2027-01-01) assign the first subdirectory as namespace. The pack emits structures/m2s/pine.mcstructure for m2s:pine. Root-level files would select the default mystructure namespace.
