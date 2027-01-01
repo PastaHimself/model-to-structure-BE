@@ -1,0 +1,68 @@
+{
+  "formatVersion": 1,
+  "unitsPerBlock": 1,
+  "examples": [
+    {
+      "id": "pine_01",
+      "model": "models/pine_01.bbmodel",
+      "materials": { "preset": "oak" }
+    },
+    {
+      "id": "pine_tall",
+      "model": "models/pine_tall.bbmodel",
+      "materials": { "preset": "spruce" }
+    },
+    {
+      "id": "pine_wide",
+      "model": "models/pine_wide.bbmodel",
+      "materials": { "preset": "birch" }
+    },
+    {
+      "id": "pine_asymmetric",
+      "model": "models/pine_asymmetric.bbmodel",
+      "materials": { "preset": "dark_oak" }
+    },
+    {
+      "id": "boulder_small",
+      "model": "models/boulder_small.bbmodel",
+      "materials": { "preset": "stone" }
+    },
+    {
+      "id": "boulder_layered",
+      "unitsPerBlock": 0.8,
+      "model": "models/boulder_layered.bbmodel",
+      "materials": { "preset": "stone" }
+    },
+    {
+      "id": "fallen_log",
+      "model": "models/fallen_log.bbmodel",
+      "materials": {
+        "preset": "dark_oak",
+        "materials": {
+          "trunk": {
+            "block": "minecraft:dark_oak_log",
+            "states": { "pillar_axis": "x" }
+          },
+          "branch_y": {
+            "block": "minecraft:dark_oak_log",
+            "states": { "pillar_axis": "y" }
+          },
+          "branch_z": {
+            "block": "minecraft:dark_oak_log",
+            "states": { "pillar_axis": "z" }
+          }
+        }
+      }
+    },
+    {
+      "id": "roots",
+      "model": "models/roots.bbmodel",
+      "materials": { "preset": "mangrove" }
+    },
+    {
+      "id": "rock_arch_small",
+      "model": "models/rock_arch_small.bbmodel",
+      "materials": { "preset": "stone" }
+    }
+  ]
+}

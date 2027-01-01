@@ -35,7 +35,7 @@
     "test:compatibility": "vitest run tests/compatibility",
     "test:property": "vitest run tests/property",
     "benchmark": "npm run build && node dist/scripts/benchmark.js",
-    "examples": "npm run build && node dist/scripts/generate-examples.js",
+    "examples": "npm run build && node dist/scripts/generate-examples.js && node dist/scripts/simulate-examples.js",
     "verify": "npm run build && node dist/scripts/verify.js"
   },
   "dependencies": {

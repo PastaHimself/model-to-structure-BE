@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "format_version": "5.0",
+    "model_format": "free",
+    "box_uv": false
+  },
+  "name": "fallen_log",
+  "resolution": {
+    "width": 16,
+    "height": 16
+  },
+  "textures": [],
+  "groups": [
+    {
+      "uuid": "13e138d7-f828-551d-98b2-f9c97f4a7eae",
+      "name": "log",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "export": true,
+      "visibility": true,
+      "m2s": {
+        "material": "trunk",
+        "priority": 100
+      }
+    },
+    {
+      "uuid": "77aacdef-21a0-55db-9270-f58abe6c9c4f",
+      "name": "upper_branch",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "export": true,
+      "visibility": true,
+      "m2s": {
+        "material": "branch_y",
+        "priority": 90
+      }
+    },
+    {
+      "uuid": "c56f6361-18c7-5d2d-a0b8-b98df6d1627f",
+      "name": "side_branch",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "export": true,
+      "visibility": true,
+      "m2s": {
+        "material": "branch_z",
+        "priority": 90
+      }
+    }
+  ],
+  "elements": [
+    {
+      "uuid": "449626af-6801-532e-a836-8e3e596daa83",
+      "name": "log_main",
+      "type": "cube",
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        8,
+        2,
+        2
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {}
+    },
+    {
+      "uuid": "a5bfd9f4-a56c-5138-b8af-2ed9c1ff97cd",
+      "name": "branch_up",
+      "type": "cube",
+      "from": [
+        2,
+        2,
+        0
+      ],
+      "to": [
+        4,
+        4,
+        2
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {}
+    },
+    {
+      "uuid": "44f69578-7f45-5fdc-92eb-ae8b88511252",
+      "name": "branch_side",
+      "type": "cube",
+      "from": [
+        5,
+        0,
+        -2
+      ],
+      "to": [
+        7,
+        2,
+        0
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {}
+    }
+  ],
+  "outliner": [
+    {
+      "uuid": "13e138d7-f828-551d-98b2-f9c97f4a7eae",
+      "isOpen": true,
+      "children": [
+        "449626af-6801-532e-a836-8e3e596daa83"
+      ]
+    },
+    {
+      "uuid": "77aacdef-21a0-55db-9270-f58abe6c9c4f",
+      "isOpen": true,
+      "children": [
+        "a5bfd9f4-a56c-5138-b8af-2ed9c1ff97cd"
+      ]
+    },
+    {
+      "uuid": "c56f6361-18c7-5d2d-a0b8-b98df6d1627f",
+      "isOpen": true,
+      "children": [
+        "44f69578-7f45-5fdc-92eb-ae8b88511252"
+      ]
+    }
+  ]
+}
