@@ -37,15 +37,17 @@ Limits are checked before allocation. Exceeding one produces a stable `LIMIT_*` 
 | NBT nesting / collection items | 64 / 2,000,000, also bounded by remaining input bytes |
 | Encoded structure bytes | 64 MiB |
 | Preview cells | 1,048,576 |
+| Preview written positions | 32,768 |
+| Simulation written positions | 131,072 |
 | Behavior-pack assets | 256 |
-| Batch concurrency | 4 |
+| Batch concurrency | 1 (CLI), ceiling 4 |
 | Simulation grid volume | 1,048,576 |
 
 These limits target an Intel Core i5 8th-generation CPU with 16 GB RAM and integrated graphics. Two `Int32Array` layers at maximum volume occupy about 8 MiB before temporary storage. Workers, native addons, GPUs, and network services are not used. Benchmarks must justify any future change.
 
 ## Geometry and terrain rules
 
-- Scaling modes `units-per-block`, `target-height`, and `uniform-scale` are mutually exclusive. Default: 16 model units per block.
+- Scaling modes `units-per-block`, `target-height`, and `uniform-scale` are mutually exclusive. The engine defaults to 16 model units per block and the CLI defaults to one.
 - Grid-aligned bounds use exact half-open integer ranges with a `1e-9` tolerance. Fractional bounds use configurable voxel-center sampling or are rejected; geometry is never implicitly inflated.
 - Overlap priority is explicit and deterministic. Equal-priority different permutations produce tie diagnostics and a stable permutation/UUID tie-break.
 - Default terrain mode is `preserve`: unused positions are `-1`. `carve` requires explicit opt-in and explicit air/carve elements; it never fills the structure bounding box with air.
