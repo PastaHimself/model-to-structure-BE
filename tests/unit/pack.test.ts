@@ -237,6 +237,8 @@ describe('behavior pack generation', () => {
   });
 
   it('validates structure references, ground levels, and binary input before output', () => {
+    expectCode(() => generate({ ...config(), namespace: '..' }), 'PACK_CONFIG_INVALID');
+    expectCode(() => generate({ ...config(), assets: [{ id:'x', structure:'pine.mcstructure', structureId:'..:pine' }] }), 'PACK_CONFIG_INVALID');
     expectCode(() => generate(config(), {}), 'PACK_STRUCTURE_MISSING');
     expectCode(() => generate(config(), { 'pine.mcstructure': Uint8Array.of(1, 2, 3) }), 'NBT_ROOT_INVALID');
     const highGround = config();

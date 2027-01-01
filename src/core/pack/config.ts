@@ -62,13 +62,14 @@ function parseName(value: unknown, jsonPath: string): string {
 
 function parseNamespace(value: unknown, jsonPath: string): string {
   const namespace = asString(value, jsonPath, 64);
-  if (!NAMESPACE.test(namespace)) invalid('invalid Minecraft namespace', jsonPath);
+  if (!NAMESPACE.test(namespace) || namespace.endsWith('.')) invalid('invalid Minecraft namespace', jsonPath);
   return namespace;
 }
 
 function parseFullIdentifier(value: unknown, jsonPath: string): string {
   const identifier = asString(value, jsonPath, 160);
   if (!FULL_IDENTIFIER.test(identifier)) invalid('expected namespace:name', jsonPath);
+  parseNamespace(identifier.split(':')[0], jsonPath);
   return identifier;
 }
 
