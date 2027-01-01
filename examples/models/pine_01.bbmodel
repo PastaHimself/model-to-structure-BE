@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "format_version": "5.0",
+    "model_format": "free",
+    "box_uv": false
+  },
+  "name": "pine_01",
+  "resolution": {
+    "width": 16,
+    "height": 16
+  },
+  "textures": [],
+  "groups": [
+    {
+      "uuid": "11111111-1111-4111-8111-111111111111",
+      "name": "trunk",
+      "origin": [0, 0, 0],
+      "rotation": [0, 0, 0],
+      "export": true,
+      "visibility": true,
+      "m2s": {
+        "material": "trunk",
+        "priority": 100
+      }
+    },
+    {
+      "uuid": "22222222-2222-4222-8222-222222222222",
+      "name": "canopy",
+      "origin": [0, 0, 0],
+      "rotation": [0, 0, 0],
+      "export": true,
+      "visibility": true,
+      "m2s": {
+        "material": "canopy",
+        "priority": 0
+      }
+    }
+  ],
+  "elements": [
+    {
+      "uuid": "a0000000-0000-4000-8000-000000000001",
+      "name": "trunk_main",
+      "type": "cube",
+      "from": [0, 0, 0],
+      "to": [1, 9, 1],
+      "origin": [0, 0, 0],
+      "faces": {}
+    },
+    {
+      "uuid": "a0000000-0000-4000-8000-000000000002",
+      "name": "canopy_lower",
+      "type": "cube",
+      "from": [-3, 4, -3],
+      "to": [4, 6, 4],
+      "origin": [0, 0, 0],
+      "faces": {}
+    },
+    {
+      "uuid": "a0000000-0000-4000-8000-000000000003",
+      "name": "canopy_middle",
+      "type": "cube",
+      "from": [-2, 6, -2],
+      "to": [3, 8, 3],
+      "origin": [0, 0, 0],
+      "faces": {}
+    },
+    {
+      "uuid": "a0000000-0000-4000-8000-000000000004",
+      "name": "canopy_upper",
+      "type": "cube",
+      "from": [-1, 8, -1],
+      "to": [2, 10, 2],
+      "origin": [0, 0, 0],
+      "faces": {}
+    },
+    {
+      "uuid": "a0000000-0000-4000-8000-000000000005",
+      "name": "canopy_tip",
+      "type": "cube",
+      "from": [0, 10, 0],
+      "to": [1, 11, 1],
+      "origin": [0, 0, 0],
+      "faces": {}
+    }
+  ],
+  "outliner": [
+    {
+      "uuid": "11111111-1111-4111-8111-111111111111",
+      "isOpen": true,
+      "children": [
+        "a0000000-0000-4000-8000-000000000001"
+      ]
+    },
+    {
+      "uuid": "22222222-2222-4222-8222-222222222222",
+      "isOpen": true,
+      "children": [
+        "a0000000-0000-4000-8000-000000000002",
+        "a0000000-0000-4000-8000-000000000003",
+        "a0000000-0000-4000-8000-000000000004",
+        "a0000000-0000-4000-8000-000000000005"
+      ]
+    }
+  ]
+}

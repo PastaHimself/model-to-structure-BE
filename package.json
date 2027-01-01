@@ -1,0 +1,52 @@
+{
+  "name": "model-to-structure-be",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Deterministic Blockbench bbmodel to Minecraft Bedrock mcstructure converter",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "m2s": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "docs",
+    "README.md"
+  ],
+  "engines": {
+    "node": "^22.12.0 || ^24.0.0 || >=26.0.0"
+  },
+  "scripts": {
+    "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\"",
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:unit": "vitest run tests/unit",
+    "test:integration": "vitest run tests/integration",
+    "test:regression": "vitest run tests/regression",
+    "test:compatibility": "vitest run tests/compatibility",
+    "test:property": "vitest run tests/property",
+    "benchmark": "npm run build && node dist/scripts/benchmark.js",
+    "examples": "npm run build && node dist/scripts/generate-examples.js && node dist/scripts/simulate-examples.js",
+    "verify": "npm run build && node dist/scripts/verify.js"
+  },
+  "dependencies": {
+    "prismarine-nbt": "2.10.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "22.20.8",
+    "eslint": "10.0.1",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.79.0",
+    "vitest": "3.2.4"
+  }
+}

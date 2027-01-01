@@ -1,0 +1,260 @@
+{
+  "meta": {
+    "format_version": "5.0",
+    "model_format": "free",
+    "box_uv": false
+  },
+  "name": "rock_arch_small",
+  "resolution": {
+    "width": 16,
+    "height": 16
+  },
+  "textures": [],
+  "groups": [
+    {
+      "uuid": "14b89da6-f6a5-547a-93bb-0eac43e85460",
+      "name": "arch_stone",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "export": true,
+      "visibility": true,
+      "m2s": {
+        "material": "stone",
+        "priority": 0
+      }
+    },
+    {
+      "uuid": "20137802-2040-5906-a6eb-80154511af13",
+      "name": "mossy_cap",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "export": true,
+      "visibility": true,
+      "m2s": {
+        "material": "mossy_cobblestone",
+        "priority": 10
+      }
+    }
+  ],
+  "elements": [
+    {
+      "uuid": "862277d4-a079-5a43-a3b8-1fa148fd9a5b",
+      "name": "left_foot",
+      "type": "cube",
+      "from": [
+        -4,
+        0,
+        -2
+      ],
+      "to": [
+        -1,
+        2,
+        3
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {}
+    },
+    {
+      "uuid": "2577347d-3385-5cb1-a193-15ec86b9dc42",
+      "name": "right_foot",
+      "type": "cube",
+      "from": [
+        1,
+        0,
+        -2
+      ],
+      "to": [
+        4,
+        2,
+        3
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {}
+    },
+    {
+      "uuid": "1bac1be0-2e42-5b88-90cb-0a56850f3b29",
+      "name": "left_pillar",
+      "type": "cube",
+      "from": [
+        -3,
+        0,
+        -1
+      ],
+      "to": [
+        -1,
+        4,
+        2
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {}
+    },
+    {
+      "uuid": "ec619c20-ffe2-5168-a4ea-fe4c650c2c50",
+      "name": "right_pillar",
+      "type": "cube",
+      "from": [
+        1,
+        0,
+        -1
+      ],
+      "to": [
+        3,
+        4,
+        2
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {}
+    },
+    {
+      "uuid": "0329c297-759f-5b72-aba4-105b7a5b6e14",
+      "name": "lintel",
+      "type": "cube",
+      "from": [
+        -3,
+        4,
+        -1
+      ],
+      "to": [
+        3,
+        6,
+        2
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {}
+    },
+    {
+      "uuid": "40f3920b-b08c-5199-a91c-2ef6bc9fd979",
+      "name": "cap",
+      "type": "cube",
+      "from": [
+        -2,
+        6,
+        -1
+      ],
+      "to": [
+        2,
+        8,
+        2
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {}
+    },
+    {
+      "uuid": "5c244269-8c6a-51b9-8c11-095f7d468142",
+      "name": "keystone",
+      "type": "cube",
+      "from": [
+        -1,
+        6,
+        -2
+      ],
+      "to": [
+        1,
+        8,
+        3
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {}
+    }
+  ],
+  "outliner": [
+    {
+      "uuid": "14b89da6-f6a5-547a-93bb-0eac43e85460",
+      "isOpen": true,
+      "children": [
+        "862277d4-a079-5a43-a3b8-1fa148fd9a5b",
+        "2577347d-3385-5cb1-a193-15ec86b9dc42",
+        "1bac1be0-2e42-5b88-90cb-0a56850f3b29",
+        "ec619c20-ffe2-5168-a4ea-fe4c650c2c50",
+        "0329c297-759f-5b72-aba4-105b7a5b6e14"
+      ]
+    },
+    {
+      "uuid": "20137802-2040-5906-a6eb-80154511af13",
+      "isOpen": true,
+      "children": [
+        "40f3920b-b08c-5199-a91c-2ef6bc9fd979",
+        "5c244269-8c6a-51b9-8c11-095f7d468142"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "namespace": "m2s",
+  "id": "forest",
+  "name": "M2S Example Forest",
+  "description": "Deterministic offline examples generated from editable Blockbench models",
+  "version": [1, 0, 0],
+  "biomeTags": ["forest", "taiga"],
+  "density": 3,
+  "scatterChance": 75,
+  "offset": [0, 0, 0],
+  "assets": [
+    {
+      "id": "pine_01",
+      "structure": "pine_01",
+      "rotation": "random",
+      "weight": 5,
+      "adjustmentRadius": 2
+    },
+    {
+      "id": "pine_tall",
+      "structure": "pine_tall",
+      "offset": [1, 0, 0],
+      "constraints": {"grounded": true, "unburied": true, "blockIntersectionAllowlist": ["minecraft:air"]},
+      "rotation": "random",
+      "weight": 3,
+      "adjustmentRadius": 2
+    },
+    {
+      "id": "pine_wide",
+      "structure": "pine_wide",
+      "rotation": "random",
+      "weight": 2,
+      "adjustmentRadius": 2
+    },
+    {
+      "id": "pine_asymmetric",
+      "structure": "pine_asymmetric",
+      "rotation": "random",
+      "weight": 2,
+      "adjustmentRadius": 2
+    },
+    {
+      "id": "boulder_small",
+      "structure": "boulder_small",
+      "rotation": "random",
+      "weight": 4,
+      "adjustmentRadius": 1
+    },
+    {
+      "id": "boulder_layered",
+      "structure": "boulder_layered",
+      "rotation": "random",
+      "weight": 2,
+      "adjustmentRadius": 1
+    },
+    {
+      "id": "fallen_log",
+      "structure": "fallen_log",
+      "rotation": "random",
+      "weight": 2,
+      "adjustmentRadius": 1
+    },
+    {
+      "id": "roots",
+      "structure": "roots",
+      "rotation": "random",
+      "weight": 2,
+      "adjustmentRadius": 1
+    },
+    {
+      "id": "rock_arch_small",
+      "structure": "rock_arch_small",
+      "rotation": 0,
+      "weight": 1,
+      "adjustmentRadius": 1
+    }
+  ]
+}

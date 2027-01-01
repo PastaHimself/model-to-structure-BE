@@ -1,0 +1,152 @@
+{
+  "meta": {
+    "format_version": "5.0",
+    "model_format": "free",
+    "box_uv": false
+  },
+  "name": "boulder_small",
+  "resolution": {
+    "width": 16,
+    "height": 16
+  },
+  "textures": [],
+  "groups": [
+    {
+      "uuid": "c3666013-7e43-5167-8bbb-9581846a8f6c",
+      "name": "stone_body",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "export": true,
+      "visibility": true,
+      "m2s": {
+        "material": "rock",
+        "priority": 0
+      }
+    },
+    {
+      "uuid": "875dbf57-ac16-5213-97ad-71ed843c606b",
+      "name": "moss_cap",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "export": true,
+      "visibility": true,
+      "m2s": {
+        "material": "mossy",
+        "priority": 10
+      }
+    }
+  ],
+  "elements": [
+    {
+      "uuid": "cd4db343-b495-5332-bd83-1b95abe161ac",
+      "name": "base",
+      "type": "cube",
+      "from": [
+        -2,
+        0,
+        -1
+      ],
+      "to": [
+        2,
+        2,
+        2
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {}
+    },
+    {
+      "uuid": "7a976d9d-2ecc-5908-b1e2-cf20dfccda8f",
+      "name": "core",
+      "type": "cube",
+      "from": [
+        -1,
+        0,
+        -2
+      ],
+      "to": [
+        2,
+        3,
+        2
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {}
+    },
+    {
+      "uuid": "810d816a-1630-5a39-a838-198899fc1c27",
+      "name": "cap",
+      "type": "cube",
+      "from": [
+        0,
+        2,
+        -1
+      ],
+      "to": [
+        2,
+        4,
+        1
+      ],
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {}
+    }
+  ],
+  "outliner": [
+    {
+      "uuid": "c3666013-7e43-5167-8bbb-9581846a8f6c",
+      "isOpen": true,
+      "children": [
+        "cd4db343-b495-5332-bd83-1b95abe161ac",
+        "7a976d9d-2ecc-5908-b1e2-cf20dfccda8f"
+      ]
+    },
+    {
+      "uuid": "875dbf57-ac16-5213-97ad-71ed843c606b",
+      "isOpen": true,
+      "children": [
+        "810d816a-1630-5a39-a838-198899fc1c27"
+      ]
+    }
+  ]
+}
