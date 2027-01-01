@@ -1,0 +1,118 @@
+{
+  "version": 18168865,
+  "blocks": {
+    "minecraft:air": { "states": {} },
+    "minecraft:acacia_leaves": {
+      "states": {
+        "persistent_bit": { "type": "boolean", "default": false },
+        "update_bit": { "type": "boolean", "default": false }
+      }
+    },
+    "minecraft:acacia_log": {
+      "states": {
+        "pillar_axis": { "type": "string", "values": ["x", "y", "z"], "default": "y" }
+      }
+    },
+    "minecraft:amethyst_block": { "states": {} },
+    "minecraft:birch_leaves": {
+      "states": {
+        "persistent_bit": { "type": "boolean", "default": false },
+        "update_bit": { "type": "boolean", "default": false }
+      }
+    },
+    "minecraft:birch_log": {
+      "states": {
+        "pillar_axis": { "type": "string", "values": ["x", "y", "z"], "default": "y" }
+      }
+    },
+    "minecraft:cobblestone": { "states": {} },
+    "minecraft:dark_oak_leaves": {
+      "states": {
+        "persistent_bit": { "type": "boolean", "default": false },
+        "update_bit": { "type": "boolean", "default": false }
+      }
+    },
+    "minecraft:dark_oak_log": {
+      "states": {
+        "pillar_axis": { "type": "string", "values": ["x", "y", "z"], "default": "y" }
+      }
+    },
+    "minecraft:end_stone": { "states": {} },
+    "minecraft:glowstone": { "states": {} },
+    "minecraft:ice": { "states": {} },
+    "minecraft:jungle_leaves": {
+      "states": {
+        "persistent_bit": { "type": "boolean", "default": false },
+        "update_bit": { "type": "boolean", "default": false }
+      }
+    },
+    "minecraft:jungle_log": {
+      "states": {
+        "pillar_axis": { "type": "string", "values": ["x", "y", "z"], "default": "y" }
+      }
+    },
+    "minecraft:ladder": {
+      "states": {
+        "facing_direction": { "type": "integer", "min": 0, "max": 5, "default": 0 }
+      }
+    },
+    "minecraft:mangrove_leaves": {
+      "states": {
+        "persistent_bit": { "type": "boolean", "default": false },
+        "update_bit": { "type": "boolean", "default": false }
+      }
+    },
+    "minecraft:mangrove_log": {
+      "states": {
+        "pillar_axis": { "type": "string", "values": ["x", "y", "z"], "default": "y" }
+      }
+    },
+    "minecraft:mangrove_roots": { "states": {} },
+    "minecraft:mossy_cobblestone": { "states": {} },
+    "minecraft:mossy_stone_bricks": { "states": {} },
+    "minecraft:muddy_mangrove_roots": { "states": {} },
+    "minecraft:oak_leaves": {
+      "states": {
+        "persistent_bit": { "type": "boolean", "default": false },
+        "update_bit": { "type": "boolean", "default": false }
+      }
+    },
+    "minecraft:oak_log": {
+      "states": {
+        "pillar_axis": { "type": "string", "values": ["x", "y", "z"], "default": "y" }
+      }
+    },
+    "minecraft:packed_ice": { "states": {} },
+    "minecraft:purpur_block": {
+      "states": {
+        "pillar_axis": { "type": "string", "values": ["x", "y", "z"], "default": "y" }
+      }
+    },
+    "minecraft:sea_lantern": { "states": {} },
+    "minecraft:snow": { "states": {} },
+    "minecraft:snow_layer": {
+      "states": {
+        "covered_bit": { "type": "boolean", "default": false },
+        "height": { "type": "integer", "min": 0, "max": 7, "default": 0 }
+      }
+    },
+    "minecraft:spruce_leaves": {
+      "states": {
+        "persistent_bit": { "type": "boolean", "default": false },
+        "update_bit": { "type": "boolean", "default": false }
+      }
+    },
+    "minecraft:spruce_log": {
+      "states": {
+        "pillar_axis": { "type": "string", "values": ["x", "y", "z"], "default": "y" }
+      }
+    },
+    "minecraft:stone": { "states": {} },
+    "minecraft:stone_bricks": { "states": {} },
+    "minecraft:stone_button": {
+      "states": {
+        "facing_direction": { "type": "integer", "min": 0, "max": 5, "default": 0 }
+      }
+    }
+  }
+}
